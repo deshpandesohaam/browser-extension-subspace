@@ -33,3 +33,38 @@ The extension automatically detects when you're logged into the Clueso web app a
 - The extension communicates with the backend API at `http://localhost:3001`
 - Recordings are saved as WebM format
 - In production, you would need to upload files to cloud storage (S3, etc.) before creating the recording record
+
+# Browser Extension Assignment
+
+## Description
+This project is a browser extension developed as part of an assignment. It includes a popup interface, background script, and content script to demonstrate core Chrome Extension functionality.
+
+## Files Included
+- `manifest.json` – Extension configuration
+- `popup.html` – Popup UI
+- `popup.js` – Popup logic
+- `background.js` – Background/service worker logic
+- `content.js` – Content script injected into webpages
+
+## How to Run / Install
+1. Clone or download this repository
+2. Open Google Chrome
+3. Go to `chrome://extensions`
+4. Enable **Developer Mode**
+5. Click **Load unpacked**
+6. Select the extension folder
+
+## Tech Stack
+- JavaScript
+- HTML
+- CSS
+- Chrome Extensions API
+
+## Submission Note
+This repository contains the complete source code for the browser extension assignment.
+
+## Related Project
+Main application repository:  
+https://github.com/deshpandesohaam/SubSpace
+
+
